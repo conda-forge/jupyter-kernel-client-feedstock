@@ -1,13 +1,13 @@
 {% set name = "jupyter-kernel-client" %}
-{% set version = "0.6.0" %}
+{% set version = "1.2.0" %}
 
 package:
   name: {{ name|lower }}
   version: {{ version }}
 
 source:
-  url: https://pypi.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace("-", "_") }}-{{ version }}.tar.gz
-  sha256: f01a9a033a931fe39262a95cb7cc44633e75c86a4de384e0164832d3ee4f3a53
+  url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name | replace("-", "_") }}-{{ version }}.tar.gz
+  sha256: 2c2109ccfcd34c48382dfa21be594c63854d3dd2c8adb0c90b6ab7a5aa9691e6
 
 build:
   script: {{ PYTHON }} -m pip install . -vv --no-deps --no-build-isolation
